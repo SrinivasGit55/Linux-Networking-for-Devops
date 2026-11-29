@@ -13,6 +13,7 @@ This repository contains beginner-friendly networking notes, subnetting explanat
 - [DHCP, TCP, and Port Numbers](./Day_7-DHCP-TCP-and-Port-Numbers.md)
 - [Subnetting Practice Questions with Answers](./Day_8-Subnetting-Practice-Questions.md)
 - [Day 9 - Switching, VLANs, Network Design & Linux Networking](./Day_9-Switching-VLANs-and-Linux-Networking.md)
+- [Day 10 - Routing Basics](./Day_10-Routing-Basics.md)
 
 ## Repository Purpose
 
@@ -64,6 +65,7 @@ This repository is designed for practical learning in:
 9. Learn DHCP, TCP communication, port numbers, and end-to-end packet flow
 10. Solve the subnetting practice questions and review the step-by-step calculations in Day 8
 11. Study switching, VLAN segmentation, network design, and Linux networking in Day 9
+12. Learn routing fundamentals, default gateways, ARP, routing tables, static and dynamic routing, and routing protocols in Day 10
 
 ## Notes
 

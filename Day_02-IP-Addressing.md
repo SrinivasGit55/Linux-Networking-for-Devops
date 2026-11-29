@@ -227,6 +227,121 @@ Public addresses are globally coordinated for Internet use and are subject to al
 
 A public IP address may identify a network interface or a service reachable through the Internet, subject to routing, firewall, and NAT configurations.
 
+
+### Public IP vs. Private IP — Key Differences
+
+Public and private IP addresses are both IPv4 addresses, but they are used in different network scopes.
+
+| Feature | Public IP Address | Private IP Address |
+| --- | --- | --- |
+| Purpose | Identifies an address used for communication over the public Internet | Identifies a device or interface inside a private network |
+| Uniqueness | Must be globally unique within the public addressing system | Can be reused in many separate private networks |
+| Internet routing | Publicly routable, subject to routing and network policies | Not routed across the public Internet |
+| Assignment | Commonly allocated by an ISP or cloud provider | Commonly assigned by a router, DHCP server, administrator, or cloud network |
+| Typical use | Internet-facing services, public endpoints, and externally reachable interfaces | Internal servers, workstations, databases, and application resources |
+| Example | An ISP-assigned address on a home router's Internet interface | `192.168.1.10` on a laptop inside a home network |
+
+### How Public and Private IP Addresses Work Together
+
+Consider a home or office network:
+
+- Laptop: `192.168.1.10` (private IP)
+- Router's Internet-facing interface: a public IP address
+- Destination: a website on the Internet
+
+When the laptop accesses the website:
+
+1. The laptop sends the packet towards its default gateway, the router.
+2. The router commonly uses Network Address Translation (NAT) to translate the private source address to its public address.
+3. The packet travels across the Internet using the public address.
+4. The router uses its NAT state to deliver the response back to the correct internal device.
+
+This allows multiple devices with private IP addresses to share an Internet connection using a public IP address.
+
+**Important:** Having a public IP does not automatically mean a service is accessible from the Internet. Firewalls, security rules, routing, and NAT configuration must also permit the traffic. A private IP can communicate with the Internet through a gateway that performs NAT, but the private address itself is not publicly routable.
+
+---
+
+### Static IP Address vs. Dynamic IP Address
+
+Static and dynamic describe **how an IP address is assigned and whether its assignment is intended to remain fixed**. This is a separate classification from public and private.
+
+#### Static IP Address
+
+A static IP address is assigned with the intention that it remains the same until an administrator or provider changes it.
+
+It can be configured manually on a device or provided through a managed reservation.
+
+Example:
+
+- Server IP: `192.168.1.10`
+- Subnet mask: `255.255.255.0`
+- Default gateway: `192.168.1.1`
+
+If this server is configured with a static private IP, its address is expected to remain `192.168.1.10` rather than being selected from a changing DHCP lease.
+
+**Why use it?**
+
+- Servers and network devices may need predictable addresses.
+- Firewall rules and monitoring configurations can refer to a known address.
+- Applications and other systems may need a stable endpoint for communication.
+
+#### Dynamic IP Address
+
+A dynamic IP address is assigned automatically, commonly through DHCP (Dynamic Host Configuration Protocol).
+
+A DHCP server provides an address to a client for a lease period, along with other network settings such as the subnet mask, default gateway, and DNS servers.
+
+Example:
+
+A laptop connects to an office network. The DHCP server may assign:
+
+- IP address: `192.168.1.105`
+- Subnet mask: `255.255.255.0`
+- Default gateway: `192.168.1.1`
+
+When the lease is renewed, the device may keep the same address or receive a different available address, depending on the DHCP server's configuration and address availability.
+
+**Why use it?**
+
+- Devices can join a network without manual IP configuration.
+- Administrators can manage address allocation centrally.
+- It reduces manual configuration work and helps avoid accidental duplicate assignments.
+
+#### Static vs. Dynamic IP — Key Differences
+
+| Feature | Static IP | Dynamic IP |
+| --- | --- | --- |
+| Assignment | Configured manually or assigned through a reservation | Assigned automatically, commonly by DHCP |
+| Address consistency | Intended to remain fixed | Can change when a lease is renewed or a device reconnects |
+| Administration | Requires planned configuration or reservation management | Address allocation is centrally managed by DHCP |
+| Common use | Servers, network devices, and services that need a predictable address | Laptops, desktops, phones, and other client devices |
+| Main advantage | Predictable addressing | Easier and more scalable address management |
+| Consideration | Must be planned carefully to avoid conflicts | Depends on DHCP availability and correct lease configuration |
+
+A dynamic address does **not** necessarily change every time a device reconnects. A DHCP server may renew the same address for the device. The important point is that the client does not independently guarantee that the address will remain fixed.
+
+### Public/Private and Static/Dynamic Are Different Classifications
+
+Do not treat these terms as opposites. An address can be public or private, and it can be assigned statically or dynamically.
+
+| Address scope | Static assignment example | Dynamic assignment example |
+| --- | --- | --- |
+| Private | A server configured with `192.168.1.10` manually, or through a DHCP reservation | A laptop receives `192.168.1.105` from the private network's DHCP server |
+| Public | A service or network interface uses a provider-assigned public address intended to remain fixed | An ISP or provider assigns a public address dynamically, which may change |
+
+For example, a server can use a **static private IP** inside a cloud virtual network, while a home router can receive a **dynamic public IP** from an Internet service provider.
+
+### DevOps and Cloud Networking Examples
+
+- **Private IPs:** Commonly used for communication between application servers, databases, and internal services inside a VPC or VNet.
+- **Public IPs:** Used when a resource needs a public Internet endpoint, subject to firewall and routing configuration.
+- **Static private IPs:** Useful when internal systems need a predictable address, such as a database endpoint referenced by other infrastructure.
+- **Dynamic private IPs:** Common for client machines and resources whose addresses can be allocated automatically.
+- **Stable public endpoints:** Useful for services that must be reached at a predictable public address; cloud providers offer provider-specific ways to reserve or associate public addresses.
+
+In cloud environments, prefer private connectivity for internal application components where possible. Expose only the services that genuinely need public access, and control that access through appropriate network security rules.
+
 ---
 
 ## 10. Why Do We Need Subnet Masks?

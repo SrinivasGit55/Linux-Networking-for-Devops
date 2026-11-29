@@ -4,15 +4,15 @@ This repository contains beginner-friendly networking notes, subnetting explanat
 
 ## Daily / Topic Notes
 
-- [Network-Basics.md](./Day_1-Network-Basics.md)
-- [IP-Addressing.md](./Day_2-IP-Addressing.md)
-- [IPv4-Addressing.md](./Day_3-IPv4-Addressing.md)
-- [Subnetting-Deep-Dive.md](./Day_4-Subnetting-Deep-Dive.md)
-- [Subnetting-Supernetting.md](./Day_5-Subnetting-and-Supernetting.md)
-- [Inter-Networking-Devices.md](./Day_6-Inter-Networking-Devices.md)
-- [DHCP, TCP, and Port Numbers](./Day_7-DHCP-TCP-and-Port-Numbers.md)
-- [Subnetting Practice Questions with Answers](./Day_8-Subnetting-Practice-Questions.md)
-- [Day 9 - Switching, VLANs, Network Design & Linux Networking](./Day_9-Switching-VLANs-and-Linux-Networking.md)
+- [Day 01 - Network Basics](./Day_01-Network-Basics.md)
+- [Day 02 - IP Addressing](./Day_02-IP-Addressing.md)
+- [Day 03 - IPv4 Addressing](./Day_03-IPv4-Addressing.md)
+- [Day 04 - Subnetting Deep Dive](./Day_04-Subnetting-Deep-Dive.md)
+- [Day 05 - Subnetting and Supernetting](./Day_05-Subnetting-and-Supernetting.md)
+- [Day 06 - Inter-Networking Devices](./Day_06-Inter-Networking-Devices.md)
+- [Day 07 - DHCP, TCP, and Port Numbers](./Day_07-DHCP-TCP-and-Port-Numbers.md)
+- [Day 08 - Subnetting Practice Questions](./Day_08-Subnetting-Practice-Questions.md)
+- [Day 9 - Switching, VLANs, Network Design & Linux Networking](./Day_09-Switching-VLANs-and-Linux-Networking.md)
 - [Day 10 - Routing Basics](./Day_10-Routing-Basics.md)
 
 ## Repository Purpose
@@ -54,8 +54,8 @@ This repository is designed for practical learning in:
 
 ## Recommended Learning Order
 
-1. Start with Network-Basics.md
-2. Study IP-Addressing.md
+1. Start with Day 01 - Network Basics
+2. Study Day 02 - IP Addressing
 3. Understand CIDR and classless addressing
 4. Learn Class C subnetting with the magic table
 5. Practice subnet calculations using ipcalc

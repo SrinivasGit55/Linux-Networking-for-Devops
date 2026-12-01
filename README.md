@@ -14,6 +14,7 @@ This repository contains beginner-friendly networking notes, subnetting explanat
 - [Day 08 - Subnetting Practice Questions](./Day_08-Subnetting-Practice-Questions.md)
 - [Day 9 - Switching, VLANs, Network Design & Linux Networking](./Day_09-Switching-VLANs-and-Linux-Networking.md)
 - [Day 10 - Routing Basics](./Day_10-Routing-Basics.md)
+- [Day 11 - Advanced Routing Concepts](./Day_11-Advanced-Routing-Concepts.md)
 
 ## Repository Purpose
 
@@ -51,6 +52,13 @@ This repository is designed for practical learning in:
 - Common TCP/UDP ports and end-to-end FTP communication
 - ARP, routing, NAT, TTL, and Ethernet FCS/CRC
 - Subnetting practice using CIDR prefixes, block sizes, network IDs, and broadcast IDs
+- Routing tables, route selection, and Longest Prefix Match (LPM)
+- Static, default, host, and backup routes
+- Linux route configuration, next-hop selection, and IP forwarding
+- AWS VPC and Azure VNet route tables, gateways, peering, and virtual appliances
+- VLAN segmentation, ARP behavior, and ICMP/ping troubleshooting
+- Linux network diagnostic commands and real-world routing troubleshooting
+- Dynamic routing concepts and BGP in cloud networking
 
 ## Recommended Learning Order
 
@@ -66,6 +74,7 @@ This repository is designed for practical learning in:
 10. Solve the subnetting practice questions and review the step-by-step calculations in Day 8
 11. Study switching, VLAN segmentation, network design, and Linux networking in Day 9
 12. Learn routing fundamentals, default gateways, ARP, routing tables, static and dynamic routing, and routing protocols in Day 10
+13. Continue with advanced routing concepts in Day 11, including route selection, Longest Prefix Match, Linux static routes, IP forwarding, cloud route tables, ARP, ICMP/ping, and practical network troubleshooting
 
 ## Notes
 

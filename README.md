@@ -15,13 +15,14 @@ This repository contains beginner-friendly networking notes, subnetting explanat
 - [Day 9 - Switching, VLANs, Network Design & Linux Networking](./Day_09-Switching-VLANs-and-Linux-Networking.md)
 - [Day 10 - Routing Basics](./Day_10-Routing-Basics.md)
 - [Day 11 - Advanced Routing Concepts](./Day_11-Advanced-Routing-Concepts.md)
+- [Day 12 - IPv6 Addressing](./Day_12-IPv6-Addressing.md)
 
 ## Repository Purpose
 
 This repository is designed for practical learning in:
 - Linux networking
-- IPv4 addressing
-- CIDR and subnetting also covered supernettind
+- IPv4 and IPv6 addressing
+- CIDR and subnetting
 - CCNA-style networking fundamentals
 - DevOps network design and troubleshooting
 
@@ -33,6 +34,9 @@ This repository is designed for practical learning in:
 - Private vs public IPs
 - NAT
 - IPv4 addressing flow
+- IPv6 address format, compression, and address scopes
+- IPv4 and IPv6 header structures and fragmentation
+- IPv6 unicast, multicast, anycast, link-local addressing, and SLAAC
 - CIDR and classless addressing
 - Class C subnetting
 - Borrowing bits from host portion
@@ -59,6 +63,7 @@ This repository is designed for practical learning in:
 - VLAN segmentation, ARP behavior, and ICMP/ping troubleshooting
 - Linux network diagnostic commands and real-world routing troubleshooting
 - Dynamic routing concepts and BGP in cloud networking
+- IPv6 address planning and dual-stack cloud networking
 
 ## Recommended Learning Order
 
@@ -75,6 +80,7 @@ This repository is designed for practical learning in:
 11. Study switching, VLAN segmentation, network design, and Linux networking in Day 9
 12. Learn routing fundamentals, default gateways, ARP, routing tables, static and dynamic routing, and routing protocols in Day 10
 13. Continue with advanced routing concepts in Day 11, including route selection, Longest Prefix Match, Linux static routes, IP forwarding, cloud route tables, ARP, ICMP/ping, and practical network troubleshooting
+14. Study IPv6 addressing in Day 12, including address notation and compression, IPv4/IPv6 header differences, fragmentation, unicast/multicast/anycast, address scopes, link-local autoconfiguration, EUI-64, and cloud dual-stack networking
 
 ## Notes
 

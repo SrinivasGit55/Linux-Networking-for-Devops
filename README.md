@@ -16,6 +16,7 @@ This repository contains beginner-friendly networking notes, subnetting explanat
 - [Day 10 - Routing Basics](./Day_10-Routing-Basics.md)
 - [Day 11 - Advanced Routing Concepts](./Day_11-Advanced-Routing-Concepts.md)
 - [Day 12 - IPv6 Addressing](./Day_12-IPv6-Addressing.md)
+- [Day 13 - Network Ports and Protocols](./Day_13-Network-Ports-and-Protocols.md)
 
 ## Repository Purpose
 
@@ -64,6 +65,13 @@ This repository is designed for practical learning in:
 - Linux network diagnostic commands and real-world routing troubleshooting
 - Dynamic routing concepts and BGP in cloud networking
 - IPv6 address planning and dual-stack cloud networking
+- Network ports, source and destination ports, port ranges, and sockets
+- TCP and UDP communication, TCP handshake, and transport reliability
+- HTTP/HTTPS, FTP/FTPS/SFTP, SMTP, POP3, and IMAP
+- TLS/SSL, WebSocket, QUIC, and HTTP/3
+- BGP, autonomous systems, RPKI, and ICMP diagnostics
+- Common service ports and Linux socket inspection with `ss`
+- AWS Security Groups, Azure NSGs, Docker port mapping, and connectivity troubleshooting
 
 ## Recommended Learning Order
 
@@ -81,6 +89,7 @@ This repository is designed for practical learning in:
 12. Learn routing fundamentals, default gateways, ARP, routing tables, static and dynamic routing, and routing protocols in Day 10
 13. Continue with advanced routing concepts in Day 11, including route selection, Longest Prefix Match, Linux static routes, IP forwarding, cloud route tables, ARP, ICMP/ping, and practical network troubleshooting
 14. Study IPv6 addressing in Day 12, including address notation and compression, IPv4/IPv6 header differences, fragmentation, unicast/multicast/anycast, address scopes, link-local autoconfiguration, EUI-64, and cloud dual-stack networking
+15. Study network ports and protocols in Day 13, including port ranges, sockets, TCP/UDP, common application protocols, TLS, WebSocket, QUIC, BGP, ICMP, cloud firewall rules, Docker port mapping, Linux socket commands, and connectivity troubleshooting
 
 ## Notes
 

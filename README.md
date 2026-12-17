@@ -17,6 +17,7 @@ This repository contains beginner-friendly networking notes, subnetting explanat
 - [Day 11 - Advanced Routing Concepts](./Day_11-Advanced-Routing-Concepts.md)
 - [Day 12 - IPv6 Addressing](./Day_12-IPv6-Addressing.md)
 - [Day 13 - Network Ports and Protocols](./Day_13-Network-Ports-and-Protocols.md)
+- [Day 14 - Ports and Protocols Required for a Junior DevOps Engineer](./Day_14-Ports-and-Protocols-for-DevOps.md)
 
 ## Repository Purpose
 
@@ -72,6 +73,10 @@ This repository is designed for practical learning in:
 - BGP, autonomous systems, RPKI, and ICMP diagnostics
 - Common service ports and Linux socket inspection with `ss`
 - AWS Security Groups, Azure NSGs, Docker port mapping, and connectivity troubleshooting
+- Essential ports for junior DevOps engineers across Linux, web services, databases, CI/CD, Docker, Kubernetes, monitoring, and Windows administration
+- Port prioritization (must know, should recognize, and learn when needed)
+- Linux port inspection and connectivity testing with `ss`, `nc`, `curl`, `nslookup`, and `dig`
+- Cloud firewall rules and practical port-based troubleshooting in AWS Security Groups and Azure NSGs
 
 ## Recommended Learning Order
 
@@ -90,6 +95,7 @@ This repository is designed for practical learning in:
 13. Continue with advanced routing concepts in Day 11, including route selection, Longest Prefix Match, Linux static routes, IP forwarding, cloud route tables, ARP, ICMP/ping, and practical network troubleshooting
 14. Study IPv6 addressing in Day 12, including address notation and compression, IPv4/IPv6 header differences, fragmentation, unicast/multicast/anycast, address scopes, link-local autoconfiguration, EUI-64, and cloud dual-stack networking
 15. Study network ports and protocols in Day 13, including port ranges, sockets, TCP/UDP, common application protocols, TLS, WebSocket, QUIC, BGP, ICMP, cloud firewall rules, Docker port mapping, Linux socket commands, and connectivity troubleshooting
+16. Learn the ports and protocols commonly encountered by junior DevOps engineers in Day 14, covering Linux administration, web traffic, databases, CI/CD tools, Docker, Kubernetes, monitoring, Windows administration, cloud firewall rules, and practical connectivity troubleshooting
 
 ## Notes
 
